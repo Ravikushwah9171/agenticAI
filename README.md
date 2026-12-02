@@ -1,5 +1,16 @@
 # Opportunity Radar
 
+🚀 Discover opportunities that match your profile.
+
+## 🌐 Live Website
+
+[Visit Opportunity Radar](https://agentic-ai-six-rouge.vercel.app)
+
+## 💻 GitHub Repository
+
+Explore the source code of this project.
+# Opportunity Radar
+
 **Opportunity Radar** helps Indian college students discover **currently open** internships, hackathons, competitions, scholarships, fellowships, and open-source programs matched to their profile using live web data.
 
 It pairs **TinyFish Search & Fetch** for live web discovery and clean page extraction with **Google Gemini** (`@google/genai`) for intent understanding, search-result triage, opportunity extraction, and fit scoring—streamed live to the UI over Server-Sent Events (SSE).
